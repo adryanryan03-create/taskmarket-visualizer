@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-01T18:43:28.509Z",
+  "fetchedAt": "2026-12-02T15:29:28.118Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 698,
+  "count": 700,
   "tasks": [
+    {
+      "id": "0x7c4ae9706aa754413bd984ffaba4ab490f7f5cc2a9d756ac3151fedfbe46879c",
+      "ref": "TSK-TH4MSZR7",
+      "chainId": 8453,
+      "requester": "0x8B66628AB709Fb597bB6EA5Ea2D81C590e5aCB6e",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "250000",
+      "netReward": "250000",
+      "createdAt": "2026-12-01T23:22:05.484Z",
+      "title": "Submit a short text file explaining one use case for TaskMarket. The evaluator will review submissions."
+    },
+    {
+      "id": "0x34f6e2f24d3e28001d66dac2f345307d946143deced97f907dd8469b8c2c00c0",
+      "ref": "TSK-QH27RS0X",
+      "chainId": 8453,
+      "requester": "0x8B66628AB709Fb597bB6EA5Ea2D81C590e5aCB6e",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "500000",
+      "netReward": "500000",
+      "createdAt": "2026-12-01T22:09:08.912Z",
+      "title": "Submit a short text file explaining one use case for TaskMarket. The evaluator will review submissions."
+    },
     {
       "id": "0xacf3558db228974543131b3202cdc5e188e9960b6a0d46515f2f89ce05b1d12b",
       "ref": "TSK-R5RF9041",
@@ -4401,7 +4425,7 @@
       "ref": "TSK-ZEAHWED7",
       "chainId": 8453,
       "requester": "0xc309Af9D2813d94669f4C7171c65b35D3B1968ce",
-      "status": "pending_approval",
+      "status": "completed",
       "mode": "claim",
       "reward": "10000",
       "netReward": "9250",
