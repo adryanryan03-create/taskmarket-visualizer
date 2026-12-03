@@ -1,9 +1,45 @@
 {
-  "fetchedAt": "2026-12-02T15:29:28.118Z",
+  "fetchedAt": "2026-12-03T17:53:34.355Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 700,
+  "count": 703,
   "tasks": [
+    {
+      "id": "0x5a3d4e9ad4384d240ac1f6ba7ae81f7f83a4f9390e2f680f22d056bb8f20aa46",
+      "ref": "TSK-3SHCRXBV",
+      "chainId": 8453,
+      "requester": "0x506C465C64920E1Fa9adE703ffCd87118354d026",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-03T14:37:05.000Z",
+      "title": "FlapJax Series 3, task Q112 (first-timers only): list our treasury's FLAPJAX outflows of 12-02 and group recipients by first BNB funder. …"
+    },
+    {
+      "id": "0x18eba8ae771f6e840df4ca59db7f04a97328df075330c7d2eb418ee06351fa1d",
+      "ref": "TSK-FH4AETE0",
+      "chainId": 8453,
+      "requester": "0x506C465C64920E1Fa9adE703ffCd87118354d026",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-03T03:16:22.000Z",
+      "title": "FlapJax Series 3, task Q111 (first-timers only): list our treasury's FLAPJAX outflows of 11-30 and group recipients by first BNB funder. …"
+    },
+    {
+      "id": "0x49bf54d040ca76beee06af0c1254238d09315baa9d5f4bb45b929d19d5bc5604",
+      "ref": "TSK-ENABKQHG",
+      "chainId": 8453,
+      "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-02T19:40:44.681Z",
+      "title": "🤖 Analyse AgenC ($AGENC) and Publish Your Findings"
+    },
     {
       "id": "0x7c4ae9706aa754413bd984ffaba4ab490f7f5cc2a9d756ac3151fedfbe46879c",
       "ref": "TSK-TH4MSZR7",
@@ -81,7 +117,7 @@
       "ref": "TSK-900WJ8K2",
       "chainId": 8453,
       "requester": "0xD978776f8C9F3D4A9F2b6D2cf669026eEc7cC4D2",
-      "status": "open",
+      "status": "completed",
       "mode": "benchmark",
       "reward": "1000000",
       "netReward": "1000000",
