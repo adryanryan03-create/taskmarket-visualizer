@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T01:34:52.735Z",
+  "fetchedAt": "2026-12-05T10:15:42.159Z",
   "weeks": [
     {
       "week": "2026-09-14",
@@ -124,15 +124,15 @@
     },
     {
       "week": "2026-11-30",
-      "tempoPosters": 18,
-      "basePosters": 6,
-      "distinctPosters": 24,
-      "tempoTasks": 1197,
-      "baseTasks": 19,
-      "tasks": 1216,
-      "topPosterTasks": 494,
-      "topPosterShare": 0.406
+      "tempoPosters": 22,
+      "basePosters": 7,
+      "distinctPosters": 29,
+      "tempoTasks": 1298,
+      "baseTasks": 21,
+      "tasks": 1319,
+      "topPosterTasks": 561,
+      "topPosterShare": 0.425
     }
   ],
-  "totalTasksSeen": 3527
+  "totalTasksSeen": 3630
 }
