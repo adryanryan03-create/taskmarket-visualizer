@@ -1,9 +1,57 @@
 {
-  "fetchedAt": "2026-12-04T18:45:40.423Z",
+  "fetchedAt": "2026-12-05T01:34:52.735Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 706,
+  "count": 710,
   "tasks": [
+    {
+      "id": "0xf4e12610c03cb5a6ed9d1336a05f1081763401123055fefbfb1b0946acfc260b",
+      "ref": "TSK-EJKTP0F7",
+      "chainId": 8453,
+      "requester": "0x8B66628AB709Fb597bB6EA5Ea2D81C590e5aCB6e",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "100000",
+      "netReward": "100000",
+      "createdAt": "2026-12-04T21:33:10.000Z",
+      "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set()…"
+    },
+    {
+      "id": "0x0a1b567c289dcbbe6c1870ab20364912f10ba4999183f6afdf2490a8def6ac08",
+      "ref": "TSK-NP8ES3N7",
+      "chainId": 8453,
+      "requester": "0x8B66628AB709Fb597bB6EA5Ea2D81C590e5aCB6e",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "100000",
+      "netReward": "100000",
+      "createdAt": "2026-12-04T20:31:48.000Z",
+      "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set()…"
+    },
+    {
+      "id": "0x918e7eda6399d4fe7f0530dca2c30e9beacbfd232ee3f7218abffd6fea5fbae4",
+      "ref": "TSK-AWWS03JV",
+      "chainId": 8453,
+      "requester": "0x8B66628AB709Fb597bB6EA5Ea2D81C590e5aCB6e",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "100000",
+      "netReward": "100000",
+      "createdAt": "2026-12-04T19:30:46.000Z",
+      "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set()…"
+    },
+    {
+      "id": "0x15c3d21012f07c5bb813a28e52fb59b44e03eb995df403c84c76c9f566ca4d5e",
+      "ref": "TSK-JPMTP06W",
+      "chainId": 8453,
+      "requester": "0x8B66628AB709Fb597bB6EA5Ea2D81C590e5aCB6e",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "100000",
+      "netReward": "100000",
+      "createdAt": "2026-12-04T19:01:36.000Z",
+      "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set()…"
+    },
     {
       "id": "0xd71617d015a26740e8707781b35b74616ce7def895c801fb639e4b957488b685",
       "ref": "TSK-KPRSPHB8",
