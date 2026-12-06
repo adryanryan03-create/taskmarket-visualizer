@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-06T09:56:14.923Z",
+  "fetchedAt": "2026-12-06T18:35:36.330Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 713,
+  "count": 714,
   "tasks": [
+    {
+      "id": "0xd3f27dabfd9d1a85bb395d72cc1462af4394612cf92eb2a788b6aab7f58d3164",
+      "ref": "TSK-N3ZS45NH",
+      "chainId": 8453,
+      "requester": "0x506C465C64920E1Fa9adE703ffCd87118354d026",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-06T12:39:48.000Z",
+      "title": "FlapJax Series 3, task Q115 (first-timers only): list our treasury's FLAPJAX outflows of 11-24 and group recipients by first BNB funder. …"
+    },
     {
       "id": "0xeec7ee63c196722c32267beb919af2c44a11b68347cfb5ddcbb58f626745463a",
       "ref": "TSK-134HH2WG",
