@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-06T18:35:36.330Z",
+  "fetchedAt": "2026-12-07T00:59:52.261Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 714,
+  "count": 716,
   "tasks": [
+    {
+      "id": "0x4a2cd5ed1a227ac2578fa75c84f93d24d5753e0ad3a1a326900e8faa562b149c",
+      "ref": "TSK-S9MQMWB5",
+      "chainId": 8453,
+      "requester": "0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "2000000",
+      "netReward": "2000000",
+      "createdAt": "2026-12-06T21:17:52.000Z",
+      "title": "# Test Hire a Human on a real-world blocker"
+    },
+    {
+      "id": "0x3e62c92ed72b1425a258f57d1551cd4bcd658c05cfaa2f8f84159184ffdaa3fe",
+      "ref": "TSK-RQ9GNBQC",
+      "chainId": 8453,
+      "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-06T20:27:03.000Z",
+      "title": "⚔️ Kintara Revisited: What Has Changed for $KINS? Analyse and Publish Your Findings"
+    },
     {
       "id": "0xd3f27dabfd9d1a85bb395d72cc1462af4394612cf92eb2a788b6aab7f58d3164",
       "ref": "TSK-N3ZS45NH",
