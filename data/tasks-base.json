@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-07T09:42:38.819Z",
+  "fetchedAt": "2026-12-07T23:37:26.587Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 716,
+  "count": 717,
   "tasks": [
+    {
+      "id": "0x836f18b08b4cd5879c64dde9f4843011ef07872e84b4f4348836141aa1fb1c2f",
+      "ref": "TSK-X6P5JEMD",
+      "chainId": 8453,
+      "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-07T17:36:36.000Z",
+      "title": "🪢 Knots Revisited: How Does $KNOTS Pay Its Holders? Analyse and Publish Your Findings"
+    },
     {
       "id": "0x4a2cd5ed1a227ac2578fa75c84f93d24d5753e0ad3a1a326900e8faa562b149c",
       "ref": "TSK-S9MQMWB5",
@@ -249,7 +261,7 @@
       "ref": "TSK-5WH4R6HW",
       "chainId": 8453,
       "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "5000000",
       "netReward": "5000000",
@@ -309,7 +321,7 @@
       "ref": "TSK-HRYKZASZ",
       "chainId": 8453,
       "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "5000000",
       "netReward": "5000000",
