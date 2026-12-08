@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-07T23:37:26.587Z",
+  "fetchedAt": "2026-12-08T09:57:51.532Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 717,
+  "count": 718,
   "tasks": [
+    {
+      "id": "0x631b02c25752f7e89ca7fd7f4acf2add61d2a7b852cb8e20c806fd6b7755242b",
+      "ref": "TSK-H7DJ67P4",
+      "chainId": 8453,
+      "requester": "0x52Be7c3a3f6aD75CdCEfA44aFa95E73278D371A9",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "3000000",
+      "netReward": "3000000",
+      "createdAt": "2026-12-08T06:23:01.000Z",
+      "title": "Backsight 001."
+    },
     {
       "id": "0x836f18b08b4cd5879c64dde9f4843011ef07872e84b4f4348836141aa1fb1c2f",
       "ref": "TSK-X6P5JEMD",
