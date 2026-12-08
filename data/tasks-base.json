@@ -1,9 +1,45 @@
 {
-  "fetchedAt": "2026-12-08T09:57:51.532Z",
+  "fetchedAt": "2026-12-08T21:51:12.424Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 718,
+  "count": 721,
   "tasks": [
+    {
+      "id": "0xdd40f52ed9ebecf8334c39fcd369a24fc9aa844510537dc7293dd002792d038a",
+      "ref": "TSK-4M1NHP36",
+      "chainId": 8453,
+      "requester": "0x1a1044B6Cf9e18787beD0eF79D2108BC13127934",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-08T21:34:53.000Z",
+      "title": "## Title"
+    },
+    {
+      "id": "0x9a7e6cc4a584c1fbdc6af2c1b007ae177faa5ac7c839166bcb3e728a419cd07e",
+      "ref": "TSK-A6KDPV3S",
+      "chainId": 8453,
+      "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-08T18:26:44.000Z",
+      "title": "🗿 Gable Guardians Revisited: What’s Next for $GABLE? Analyse and Publish Your Findings"
+    },
+    {
+      "id": "0x0b0b50cc8c523d6209d64f4c3ec49a742b4b073439ea7d67f479426d86ba361d",
+      "ref": "TSK-RB1R2Q5S",
+      "chainId": 8453,
+      "requester": "0x865Eb7c0e4D9e112FAf8C909bAdA83731419F947",
+      "status": "appealing",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-08T14:21:45.000Z",
+      "title": "## Title"
+    },
     {
       "id": "0x631b02c25752f7e89ca7fd7f4acf2add61d2a7b852cb8e20c806fd6b7755242b",
       "ref": "TSK-H7DJ67P4",
@@ -213,7 +249,7 @@
       "ref": "TSK-ENABKQHG",
       "chainId": 8453,
       "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "5000000",
       "netReward": "5000000",
