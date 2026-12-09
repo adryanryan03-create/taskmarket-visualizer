@@ -1,9 +1,57 @@
 {
-  "fetchedAt": "2026-12-09T06:28:12.971Z",
+  "fetchedAt": "2026-12-09T22:06:45.284Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 721,
+  "count": 725,
   "tasks": [
+    {
+      "id": "0x7d24d29a68f77010c9557d70557372c23657357fc64ad08a64d726bdbb38a085",
+      "ref": "TSK-MYGXS8Z5",
+      "chainId": 8453,
+      "requester": "0x95e756acB015130763c3d3C9236edE436B5F0bEc",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-09T07:55:49.000Z",
+      "title": "## Title"
+    },
+    {
+      "id": "0x63ed387df106bb8ca4a29d5855c6b4a6f668707af2f94d63b28f9ddb96068ceb",
+      "ref": "TSK-FQVR2R0V",
+      "chainId": 8453,
+      "requester": "0x95e756acB015130763c3d3C9236edE436B5F0bEc",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-09T07:48:09.000Z",
+      "title": "## Title"
+    },
+    {
+      "id": "0x71d52d094a868df78247d425fb78b1c85a746f7b32fe3e0f5f5ef59857a537dd",
+      "ref": "TSK-AZ1JNE46",
+      "chainId": 8453,
+      "requester": "0x95e756acB015130763c3d3C9236edE436B5F0bEc",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-09T07:46:56.000Z",
+      "title": "## Title"
+    },
+    {
+      "id": "0xe1d91e30f9c6ca168e9d8821325ee2d8aa311d78e60f9a4e314ddd4b903aa0f5",
+      "ref": "TSK-27YW8P7E",
+      "chainId": 8453,
+      "requester": "0x95e756acB015130763c3d3C9236edE436B5F0bEc",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-09T07:46:51.000Z",
+      "title": "## Title"
+    },
     {
       "id": "0xdd40f52ed9ebecf8334c39fcd369a24fc9aa844510537dc7293dd002792d038a",
       "ref": "TSK-4M1NHP36",
@@ -33,7 +81,7 @@
       "ref": "TSK-RB1R2Q5S",
       "chainId": 8453,
       "requester": "0x865Eb7c0e4D9e112FAf8C909bAdA83731419F947",
-      "status": "appealing",
+      "status": "completed",
       "mode": "bounty",
       "reward": "1000000",
       "netReward": "1000000",
