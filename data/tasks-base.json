@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-11T22:55:42.394Z",
+  "fetchedAt": "2026-12-12T12:11:42.597Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 739,
+  "count": 741,
   "tasks": [
+    {
+      "id": "0x9fb8400f637c82a67718b76e0ae75831f06fc9dc797fb69fb0f679c57cf78a40",
+      "ref": "TSK-YH1ZM2MW",
+      "chainId": 8453,
+      "requester": "0x506C465C64920E1Fa9adE703ffCd87118354d026",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-12T00:57:29.000Z",
+      "title": "FlapJax Series 3, task Q116 (first-timers only): list our treasury's FLAPJAX outflows of 12-08 and group recipients by first BNB funder. …"
+    },
+    {
+      "id": "0xb675602b9a50cdca0fa5f396028027be665115c8f0b9d54279ff9584190e4ecf",
+      "ref": "TSK-P067BZ5W",
+      "chainId": 8453,
+      "requester": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
+      "status": "completed",
+      "mode": "bounty",
+      "reward": "80000",
+      "netReward": "80000",
+      "createdAt": "2026-12-12T00:08:32.000Z",
+      "title": "Data entry task: reply with the word READY. Instant acceptance."
+    },
     {
       "id": "0x2465cce99aa5d2619061968a03c99bf14ab1ddac4a2e457f245c7996535a8fa9",
       "ref": "TSK-WG554H62",
