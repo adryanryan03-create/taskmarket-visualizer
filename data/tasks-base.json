@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-12T12:11:42.597Z",
+  "fetchedAt": "2026-12-13T05:04:34.360Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 741,
+  "count": 743,
   "tasks": [
+    {
+      "id": "0x3037032f580549c960b5bcecdfd150601423e8bb83eb1f7aeac5c8f3568b4dac",
+      "ref": "TSK-771S264X",
+      "chainId": 8453,
+      "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "6000000",
+      "netReward": "6000000",
+      "createdAt": "2026-12-12T19:10:45.000Z",
+      "title": "🍄 Pitch $MYC to One Solana Account on X"
+    },
+    {
+      "id": "0xc3a6e0d44fcd2f2ec3486ba79abf04b833b761f4abb6419f4b7b515a9ed363ed",
+      "ref": "TSK-P7EBFB67",
+      "chainId": 8453,
+      "requester": "0x506C465C64920E1Fa9adE703ffCd87118354d026",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-12T18:40:48.000Z",
+      "title": "FlapJax Series 3, task Q117 (Relay Q): forward at least 5,000 FLAPJAX from your own wallet to a named first-timer we paid this week, with…"
+    },
     {
       "id": "0x9fb8400f637c82a67718b76e0ae75831f06fc9dc797fb69fb0f679c57cf78a40",
       "ref": "TSK-YH1ZM2MW",
