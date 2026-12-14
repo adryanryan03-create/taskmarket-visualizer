@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-13T20:57:40.523Z",
+  "fetchedAt": "2026-12-14T09:27:02.413Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 755,
+  "count": 757,
   "tasks": [
+    {
+      "id": "0x1d4fa10a0776d6e03fc0c75edec95f15e1a5a00084ed1c37233988a142a4cc5e",
+      "ref": "TSK-D6T8TRAF",
+      "chainId": 8453,
+      "requester": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
+      "status": "completed",
+      "mode": "bounty",
+      "reward": "1000",
+      "netReward": "1000",
+      "createdAt": "2026-12-14T08:06:40.000Z",
+      "title": "qv exact probe3"
+    },
+    {
+      "id": "0xcfbbc8ce997ec3afee856290c16fc598c47f3a5b8750d310426f84ce3248f478",
+      "ref": "TSK-VB5KXJTR",
+      "chainId": 8453,
+      "requester": "0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD",
+      "status": "claimed",
+      "mode": "claim",
+      "reward": "500000",
+      "netReward": "500000",
+      "createdAt": "2026-12-14T05:22:19.000Z",
+      "title": "{\"project\":\"Lumen House\",\"pilot\":\"quote-01\",\"language\":\"lh-quote@1\",\"encoding\":\"utf8\",\"operation\":\"resolve_checkout_quote\",\"synthetic\":tr…"
+    },
     {
       "id": "0x8e0bbdc2e5d20ee4b48b7336dbf08057cfa90f3a3da26fcfe3b034959751e194",
       "ref": "TSK-7R8XBVD0",
