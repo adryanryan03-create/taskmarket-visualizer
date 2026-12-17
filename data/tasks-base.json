@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-17T03:01:53.256Z",
+  "fetchedAt": "2026-12-17T10:47:09.567Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 777,
+  "count": 779,
   "tasks": [
+    {
+      "id": "0xc2637663be17c03a3a2519640988868df0fdc2a60fd45ccda72cdff5ee77e993",
+      "ref": "TSK-VKGRZC51",
+      "chainId": 8453,
+      "requester": "0x506C465C64920E1Fa9adE703ffCd87118354d026",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-17T08:57:20.000Z",
+      "title": "FlapJax Series 3, task Q120 (first-timers only): list our treasury's FLAPJAX outflows of 12-11 and group recipients by first BNB funder. …"
+    },
+    {
+      "id": "0xa59a908cc6674cd3e186c1e8c2e8d9852bea09b5d5ae193da8a4e2c1e8d09184",
+      "ref": "TSK-XRM08J74",
+      "chainId": 8453,
+      "requester": "0xB75De49b1a296A046f8e86A05ddB7Ba75741D2A1",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "6000000",
+      "netReward": "6000000",
+      "createdAt": "2026-12-17T06:49:53.000Z",
+      "title": "Backsight002"
+    },
     {
       "id": "0x5cbc674d4e0691f0b18014ef24b6afa1a01ec28c9410426cdc305e4a50c217a0",
       "ref": "TSK-JABPVYKE",
@@ -909,7 +933,7 @@
       "ref": "TSK-FH4AETE0",
       "chainId": 8453,
       "requester": "0x506C465C64920E1Fa9adE703ffCd87118354d026",
-      "status": "open",
+      "status": "expired",
       "mode": "bounty",
       "reward": "1000000",
       "netReward": "1000000",
