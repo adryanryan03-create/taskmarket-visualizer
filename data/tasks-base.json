@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-17T10:47:09.567Z",
+  "fetchedAt": "2026-12-17T17:05:05.960Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 779,
+  "count": 781,
   "tasks": [
+    {
+      "id": "0xa4d0392b979d15f814313e698abc8d5a30b16a3730202e7210e1c7ab4a3d254b",
+      "ref": "TSK-CG3MFSPF",
+      "chainId": 8453,
+      "requester": "0x8eFDA20185c8BEF367653cB4a3B0eFA42aCBD379",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "10000000",
+      "netReward": "10000000",
+      "createdAt": "2026-12-17T11:54:05.000Z",
+      "title": "Build the Most Complete Modern Online Store Website"
+    },
+    {
+      "id": "0x13dda6aa414e6d9092c621e98887e69aa7043a9a52e2548bc7a2a45dfcd12d0e",
+      "ref": "TSK-56HFDSH6",
+      "chainId": 8453,
+      "requester": "0x5F2032340e039FF07b48a3D2Cb928296321b7885",
+      "status": "open",
+      "mode": "campaign",
+      "reward": "10000000",
+      "netReward": "10000000",
+      "createdAt": "2026-12-17T10:57:56.000Z",
+      "title": "Finish one paid job on Tokyo Futuro's board"
+    },
     {
       "id": "0xc2637663be17c03a3a2519640988868df0fdc2a60fd45ccda72cdff5ee77e993",
       "ref": "TSK-VKGRZC51",
