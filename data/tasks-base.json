@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-18T14:42:37.281Z",
+  "fetchedAt": "2026-12-18T19:30:11.769Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 784,
+  "count": 786,
   "tasks": [
+    {
+      "id": "0xb08d8cc156274b41c73f2edba94c12539eca5f8c05cb3f9735271cb01ceb42d6",
+      "ref": "TSK-9YSSRNZ0",
+      "chainId": 8453,
+      "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-18T18:31:17.000Z",
+      "title": "🌍 Discover Mycelium in Your Language"
+    },
+    {
+      "id": "0xe3f0cf701e2b0288bc7ec4be550a1fccbe32557fd0b98331abfe4e647b91ca5a",
+      "ref": "TSK-ABPY2Y95",
+      "chainId": 8453,
+      "requester": "0xBC6611a161283489d23F8ec188666F525865A342",
+      "status": "open",
+      "mode": "campaign",
+      "reward": "100000000",
+      "netReward": "100000000",
+      "createdAt": "2026-12-18T17:01:16.000Z",
+      "title": "## Title"
+    },
     {
       "id": "0x5b3f768d6f4ab486bf00b36f0be6fdc9c43df7aada431d9ed98211d43ed23d6e",
       "ref": "TSK-HTJSXCSK",
@@ -501,7 +525,7 @@
       "ref": "TSK-771S264X",
       "chainId": 8453,
       "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "6000000",
       "netReward": "6000000",

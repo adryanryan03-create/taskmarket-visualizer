@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T14:42:37.281Z",
+  "fetchedAt": "2026-12-18T19:30:11.769Z",
   "chain": "tempo",
   "chainId": 4217,
   "count": 5311,
@@ -12525,7 +12525,7 @@
       "ref": "TSK-Y9SNXBRK",
       "chainId": 4217,
       "requester": "0x524f769fFBFDC51368c61c67ff915a48f6465a6C",
-      "status": "appealing",
+      "status": "completed",
       "mode": "bounty",
       "reward": "1000000",
       "netReward": "1000000",
