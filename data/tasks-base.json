@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-18T07:46:49.080Z",
+  "fetchedAt": "2026-12-18T14:42:37.281Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 783,
+  "count": 784,
   "tasks": [
+    {
+      "id": "0x5b3f768d6f4ab486bf00b36f0be6fdc9c43df7aada431d9ed98211d43ed23d6e",
+      "ref": "TSK-HTJSXCSK",
+      "chainId": 8453,
+      "requester": "0x865Eb7c0e4D9e112FAf8C909bAdA83731419F947",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1500000",
+      "netReward": "1500000",
+      "createdAt": "2026-12-18T11:31:17.000Z",
+      "title": "Make a 15-second vertical video ad for my coffee subscription app called Brewly. MP4, 1080x1920, with on-screen captions and royalty-free…"
+    },
     {
       "id": "0x4b71b67e3b8a3a494608f43474d89de228adcb5bb90c15b92bd54351fac2edbd",
       "ref": "TSK-VAS6E23J",
