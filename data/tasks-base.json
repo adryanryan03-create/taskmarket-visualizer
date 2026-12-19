@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-19T03:59:49.122Z",
+  "fetchedAt": "2026-12-19T09:57:31.144Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 786,
+  "count": 787,
   "tasks": [
+    {
+      "id": "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525",
+      "ref": "TSK-6HZK8ZN6",
+      "chainId": 8453,
+      "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "6000000",
+      "netReward": "6000000",
+      "createdAt": "2026-12-19T07:08:30.000Z",
+      "title": "⚔️ Mycelium vs. The Competition"
+    },
     {
       "id": "0xb08d8cc156274b41c73f2edba94c12539eca5f8c05cb3f9735271cb01ceb42d6",
       "ref": "TSK-9YSSRNZ0",
