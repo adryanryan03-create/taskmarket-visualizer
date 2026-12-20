@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-20T01:41:49.286Z",
+  "fetchedAt": "2026-12-20T07:38:33.828Z",
   "chain": "tempo",
   "chainId": 4217,
-  "count": 5312,
+  "count": 5313,
   "tasks": [
+    {
+      "id": "0xa9c129a255c0cb9ee5164283efad54758e53a38837e84303993b21a340c28bd6",
+      "ref": "TSK-3KPS9SH0",
+      "chainId": 4217,
+      "requester": "0x10254777bf3cAf01aE19E432cc94fC0D203Fd099",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-20T04:49:28.000Z",
+      "title": "Research brief: AI agent tools worth trying in December 2026"
+    },
     {
       "id": "0xe4f6a597bcb4b0a2c219aaf02aaf6da61ddf8ed0ac7e83e0f9bd46a6119016d0",
       "ref": "TSK-0WZQ8JH3",
