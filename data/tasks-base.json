@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T07:38:33.828Z",
+  "fetchedAt": "2026-12-20T14:05:49.358Z",
   "chain": "base",
   "chainId": 8453,
   "count": 788,
@@ -81,7 +81,7 @@
       "ref": "TSK-YYNA6WD7",
       "chainId": 8453,
       "requester": "0xF80af8ab8D325b2827fDBe30FcAbD26a6f824607",
-      "status": "worker_selected",
+      "status": "completed",
       "mode": "pitch",
       "reward": "7500000",
       "netReward": "7500000",
