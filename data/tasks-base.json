@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T03:01:32.329Z",
+  "fetchedAt": "2026-12-22T11:00:16.147Z",
   "chain": "base",
   "chainId": 8453,
   "count": 791,
@@ -105,7 +105,7 @@
       "ref": "TSK-VAS6E23J",
       "chainId": 8453,
       "requester": "0xB75De49b1a296A046f8e86A05ddB7Ba75741D2A1",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "24000000",
       "netReward": "24000000",
