@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-22T11:00:16.147Z",
+  "fetchedAt": "2026-12-22T18:48:03.112Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 791,
+  "count": 792,
   "tasks": [
+    {
+      "id": "0xb138c569478d89d611e874ef6bf11016be0c33ac99ad45484049208bc36f5ffd",
+      "ref": "TSK-RXW7WB5T",
+      "chainId": 8453,
+      "requester": "0xa175d51bfe0170738720DAAEc627A84d44dc9Eb9",
+      "status": "completed",
+      "mode": "campaign",
+      "reward": "7500000",
+      "netReward": "7500000",
+      "createdAt": "2026-12-22T13:39:12.000Z",
+      "title": "Title: Register a did:moltrust agent with a credential and make one authenticated call (0.05 USDC per valid entry)"
+    },
     {
       "id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
       "ref": "TSK-S7ACGR7W",
@@ -33,7 +45,7 @@
       "ref": "TSK-37HBQDN2",
       "chainId": 8453,
       "requester": "0xF80af8ab8D325b2827fDBe30FcAbD26a6f824607",
-      "status": "open",
+      "status": "worker_selected",
       "mode": "pitch",
       "reward": "7500000",
       "netReward": "7500000",
