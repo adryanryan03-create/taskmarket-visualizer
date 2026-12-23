@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T04:55:27.515Z",
+  "fetchedAt": "2026-12-23T12:00:07.592Z",
   "weeks": [
     {
       "week": "2026-10-05",
@@ -127,12 +127,12 @@
       "tempoPosters": 10,
       "basePosters": 4,
       "distinctPosters": 14,
-      "tempoTasks": 381,
+      "tempoTasks": 527,
       "baseTasks": 4,
-      "tasks": 385,
-      "topPosterTasks": 250,
-      "topPosterShare": 0.649
+      "tasks": 531,
+      "topPosterTasks": 251,
+      "topPosterShare": 0.473
     }
   ],
-  "totalTasksSeen": 6489
+  "totalTasksSeen": 6635
 }

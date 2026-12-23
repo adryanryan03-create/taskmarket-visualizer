@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T04:55:27.515Z",
+  "fetchedAt": "2026-12-23T12:00:07.592Z",
   "chain": "base",
   "chainId": 8453,
   "count": 792,
@@ -753,7 +753,7 @@
       "ref": "TSK-D7BNBHED",
       "chainId": 8453,
       "requester": "0x47b9Ba596A4693133892387DDEAEFb4B72005fE2",
-      "status": "open",
+      "status": "expired",
       "mode": "bounty",
       "reward": "10000000",
       "netReward": "10000000",
