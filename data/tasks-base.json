@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-24T05:00:09.777Z",
+  "fetchedAt": "2026-12-24T12:18:01.350Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 800,
+  "count": 801,
   "tasks": [
+    {
+      "id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
+      "ref": "TSK-NBKFW2YS",
+      "chainId": 8453,
+      "requester": "0x506C465C64920E1Fa9adE703ffCd87118354d026",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-24T08:55:20.000Z",
+      "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. …"
+    },
     {
       "id": "0x66386bc28ce76f2a9503d523492a989773e0f00ccc1a64093359ac55f01eafdc",
       "ref": "TSK-6BC63XDD",
@@ -45,10 +57,10 @@
       "ref": "TSK-QA4K7V21",
       "chainId": 8453,
       "requester": "0xE1C7C7db3452E25b8bEaaD028703e6Ecf9fb95Cc",
-      "status": "open",
+      "status": "completed",
       "mode": "auction",
       "reward": "200000",
-      "netReward": null,
+      "netReward": "1000",
       "createdAt": "2026-12-23T21:14:09.000Z",
       "title": "Make a 10-row practice sales file with two planted mistakes"
     },
