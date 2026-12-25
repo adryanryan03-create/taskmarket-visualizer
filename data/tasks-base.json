@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T23:55:14.777Z",
+  "fetchedAt": "2026-12-25T04:49:03.982Z",
   "chain": "base",
   "chainId": 8453,
   "count": 801,
@@ -69,7 +69,7 @@
       "ref": "TSK-WB0702S9",
       "chainId": 8453,
       "requester": "0xE1C7C7db3452E25b8bEaaD028703e6Ecf9fb95Cc",
-      "status": "pending_approval",
+      "status": "completed",
       "mode": "pitch",
       "reward": "250000",
       "netReward": "250000",
