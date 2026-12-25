@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-25T11:57:09.583Z",
+  "fetchedAt": "2026-12-25T18:32:47.486Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 801,
+  "count": 802,
   "tasks": [
+    {
+      "id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+      "ref": "TSK-0TKB8KWG",
+      "chainId": 8453,
+      "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "5000000",
+      "netReward": "5000000",
+      "createdAt": "2026-12-25T16:32:08.000Z",
+      "title": "😂 Recreate Your Favorite Meme with Myceli"
+    },
     {
       "id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
       "ref": "TSK-NBKFW2YS",
@@ -177,7 +189,7 @@
       "ref": "TSK-6HZK8ZN6",
       "chainId": 8453,
       "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "6000000",
       "netReward": "6000000",
@@ -189,7 +201,7 @@
       "ref": "TSK-9YSSRNZ0",
       "chainId": 8453,
       "requester": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "5000000",
       "netReward": "5000000",

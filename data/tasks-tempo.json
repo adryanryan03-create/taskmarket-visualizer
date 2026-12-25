@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T11:57:09.583Z",
+  "fetchedAt": "2026-12-25T18:32:47.486Z",
   "chain": "tempo",
   "chainId": 4217,
   "count": 6046,
@@ -2109,7 +2109,7 @@
       "ref": "TSK-XMGFF96F",
       "chainId": 4217,
       "requester": "0xD6e54a2A778A57313bC80C56Ae01172dbaDBf99f",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "100000",
       "netReward": "100000",
