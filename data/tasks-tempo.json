@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T04:44:59.188Z",
+  "fetchedAt": "2026-12-26T11:27:56.732Z",
   "chain": "tempo",
   "chainId": 4217,
   "count": 6046,
@@ -30261,7 +30261,7 @@
       "ref": "TSK-493X525V",
       "chainId": 4217,
       "requester": "0xE004c9aaC7773117b0f5727A0478c6647B48c393",
-      "status": "open",
+      "status": "expired",
       "mode": "bounty",
       "reward": "1000000",
       "netReward": "1000000",
