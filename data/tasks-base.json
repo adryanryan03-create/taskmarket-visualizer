@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-28T00:37:36.635Z",
+  "fetchedAt": "2026-12-28T07:45:01.688Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 814,
+  "count": 815,
   "tasks": [
+    {
+      "id": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
+      "ref": "TSK-FZZ7J7BH",
+      "chainId": 8453,
+      "requester": "0x17DAb38625a7295A897E458b17fB705fD1399Cac",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-28T02:57:44.000Z",
+      "title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement"
+    },
     {
       "id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
       "ref": "TSK-DNGYF4QP",
