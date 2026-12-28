@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T07:45:01.688Z",
+  "fetchedAt": "2026-12-28T18:37:10.938Z",
   "weeks": [
     {
       "week": "2026-10-12",
@@ -94,11 +94,11 @@
       "tempoPosters": 63,
       "basePosters": 10,
       "distinctPosters": 72,
-      "tempoTasks": 776,
+      "tempoTasks": 775,
       "baseTasks": 39,
-      "tasks": 815,
-      "topPosterTasks": 637,
-      "topPosterShare": 0.782
+      "tasks": 814,
+      "topPosterTasks": 636,
+      "topPosterShare": 0.781
     },
     {
       "week": "2026-12-14",
@@ -124,15 +124,15 @@
     },
     {
       "week": "2026-12-28",
-      "tempoPosters": 3,
-      "basePosters": 1,
-      "distinctPosters": 4,
-      "tempoTasks": 6,
-      "baseTasks": 1,
-      "tasks": 7,
+      "tempoPosters": 5,
+      "basePosters": 2,
+      "distinctPosters": 7,
+      "tempoTasks": 8,
+      "baseTasks": 4,
+      "tasks": 12,
       "topPosterTasks": 3,
-      "topPosterShare": 0.429
+      "topPosterShare": 0.25
     }
   ],
-  "totalTasksSeen": 6868
+  "totalTasksSeen": 6872
 }

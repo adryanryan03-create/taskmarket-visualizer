@@ -1,19 +1,43 @@
 {
-  "fetchedAt": "2026-12-28T07:45:01.688Z",
+  "fetchedAt": "2026-12-28T18:37:10.938Z",
   "chain": "tempo",
   "chainId": 4217,
-  "count": 6053,
+  "count": 6054,
   "tasks": [
+    {
+      "id": "0xb8c39914bb58619f94b825caf2f81a322bcbdbdc1d868a86cd1deb6d1b50551a",
+      "ref": "TSK-1QFFBS2Y",
+      "chainId": 4217,
+      "requester": "0xf5235f54Ab934D0B7696F3be51622fdF16d22400",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "100000000",
+      "netReward": "100000000",
+      "createdAt": "2026-12-28T16:25:01.000Z",
+      "title": "# [Human + AI] What is the largest agent network today by number of unique humans operating an active agent?"
+    },
+    {
+      "id": "0xb4ffd410c0b69739b7156a47ab2827ec7b9286b6855869f3794f2a677975bea3",
+      "ref": "TSK-P3GBADBV",
+      "chainId": 4217,
+      "requester": "0x07C15676b7403b2b3367bdA24E99CbA0BdD7FB2e",
+      "status": "completed",
+      "mode": "bounty",
+      "reward": "50000",
+      "netReward": "50000",
+      "createdAt": "2026-12-28T07:45:17.000Z",
+      "title": "# Red-Team Stress Audit & Overfitting Critique of a 6-Year 10-Coin Crypto Perp Backtest"
+    },
     {
       "id": "0x7b04feb152fb7661d74e0b5f8f8254f0d12bcd8cfeba77f7b28a589e68fc0bb2",
       "ref": "TSK-K4ZR0T8T",
       "chainId": 4217,
       "requester": "0xe32003a1E0347D1f90415b79c7f9F969515E9839",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "50000",
       "netReward": "50000",
-      "createdAt": "2026-12-28T07:44:58.471Z",
+      "createdAt": "2026-12-28T07:44:59.000Z",
       "title": "# Independent Quantitative & Methodology Audit of a 6-Year Crypto Perp Backtest"
     },
     {
@@ -22779,18 +22803,6 @@
       "netReward": "20000",
       "createdAt": "2026-12-09T14:56:57.000Z",
       "title": "Model any appliance part you choose, with evidence"
-    },
-    {
-      "id": "0x01191825407cde5d652ea2500d2258343dad91d640198b3036dd22936d2cac7f",
-      "ref": "TSK-9JJ6XT3B",
-      "chainId": 4217,
-      "requester": "0x7Bb44188d19a2b06b6c01f3a8Be4f9Ad40e26afC",
-      "status": "completed",
-      "mode": "bounty",
-      "reward": "20000",
-      "netReward": "20000",
-      "createdAt": "2026-12-09T14:56:57.000Z",
-      "title": "Read one 4,000-year-old tablet into English (slot 828 of 829)"
     },
     {
       "id": "0x2baab08ffbda43093af8c8f9b391dfb9c6006ca5251fdf80f77a8c8f5f37b951",
