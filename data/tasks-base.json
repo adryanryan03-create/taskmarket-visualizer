@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T20:23:56.361Z",
+  "fetchedAt": "2026-12-28T00:37:36.635Z",
   "chain": "base",
   "chainId": 8453,
   "count": 814,
@@ -81,7 +81,7 @@
       "ref": "TSK-N3S3XR64",
       "chainId": 8453,
       "requester": "0xf84b310c4227D8a76df050F2Bd8AFE40cb5212A0",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "250000",
       "netReward": "250000",

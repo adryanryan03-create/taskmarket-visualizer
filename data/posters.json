@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T20:23:56.361Z",
+  "fetchedAt": "2026-12-28T00:37:36.635Z",
   "weeks": [
-    {
-      "week": "2026-10-05",
-      "tempoPosters": 0,
-      "basePosters": 7,
-      "distinctPosters": 7,
-      "tempoTasks": 0,
-      "baseTasks": 34,
-      "tasks": 34,
-      "topPosterTasks": 15,
-      "topPosterShare": 0.441
-    },
     {
       "week": "2026-10-12",
       "tempoPosters": 0,
@@ -132,6 +121,17 @@
       "tasks": 757,
       "topPosterTasks": 344,
       "topPosterShare": 0.454
+    },
+    {
+      "week": "2026-12-28",
+      "tempoPosters": 0,
+      "basePosters": 0,
+      "distinctPosters": 0,
+      "tempoTasks": 0,
+      "baseTasks": 0,
+      "tasks": 0,
+      "topPosterTasks": 0,
+      "topPosterShare": 0
     }
   ],
   "totalTasksSeen": 6861
