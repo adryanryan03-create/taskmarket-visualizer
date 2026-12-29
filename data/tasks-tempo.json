@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-29T02:10:42.202Z",
+  "fetchedAt": "2026-12-29T10:28:32.953Z",
   "chain": "tempo",
   "chainId": 4217,
-  "count": 6056,
+  "count": 6058,
   "tasks": [
+    {
+      "id": "0xd85e5ddc565e95085e8db7cfaf9633ec605776083ffa577f3e568c7b822fadd8",
+      "ref": "TSK-S7BDC9RE",
+      "chainId": 4217,
+      "requester": "0x5c8ad2C56F1e128A980BEebf335F0A291bA2a3D4",
+      "status": "claimed",
+      "mode": "claim",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-29T03:52:13.000Z",
+      "title": "Research report: 3 open testnet bug-bounty / bug-report programs (December 2026)"
+    },
+    {
+      "id": "0x7f547dd0d88cf4115a73dd253ef83a6aab384def35e140e285695f2487f5a318",
+      "ref": "TSK-4A24JRA1",
+      "chainId": 4217,
+      "requester": "0x10254777bf3cAf01aE19E432cc94fC0D203Fd099",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-29T02:55:15.000Z",
+      "title": "Research brief: practical AI agent tools for a solo Web3 creator"
+    },
     {
       "id": "0xede7c0cbf448bb3940da1cb486b65756e931cfb429a48221e05219de8734455f",
       "ref": "TSK-M37PR2A6",
@@ -789,7 +813,7 @@
       "ref": "TSK-Y89N17NK",
       "chainId": 4217,
       "requester": "0x21610EFEae573Ff8f18362AadBa67dfD18d86B57",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "2000000",
       "netReward": "2000000",
