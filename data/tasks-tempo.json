@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-28T18:37:10.938Z",
+  "fetchedAt": "2026-12-29T02:10:42.202Z",
   "chain": "tempo",
   "chainId": 4217,
-  "count": 6054,
+  "count": 6056,
   "tasks": [
+    {
+      "id": "0xede7c0cbf448bb3940da1cb486b65756e931cfb429a48221e05219de8734455f",
+      "ref": "TSK-M37PR2A6",
+      "chainId": 4217,
+      "requester": "0x4031a9a45aB4759e6A4Ce80A754c77A658bDd532",
+      "status": "claimed",
+      "mode": "claim",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-28T19:53:15.000Z",
+      "title": "Create an original Bengali–English glossary for beginners using GenLayer Portal and agent marketplaces. Deliver one UTF-8 Markdown file u…"
+    },
     {
       "id": "0xb8c39914bb58619f94b825caf2f81a322bcbdbdc1d868a86cd1deb6d1b50551a",
       "ref": "TSK-1QFFBS2Y",
@@ -22803,6 +22815,18 @@
       "netReward": "20000",
       "createdAt": "2026-12-09T14:56:57.000Z",
       "title": "Model any appliance part you choose, with evidence"
+    },
+    {
+      "id": "0x01191825407cde5d652ea2500d2258343dad91d640198b3036dd22936d2cac7f",
+      "ref": "TSK-9JJ6XT3B",
+      "chainId": 4217,
+      "requester": "0x7Bb44188d19a2b06b6c01f3a8Be4f9Ad40e26afC",
+      "status": "completed",
+      "mode": "bounty",
+      "reward": "20000",
+      "netReward": "20000",
+      "createdAt": "2026-12-09T14:56:57.000Z",
+      "title": "Read one 4,000-year-old tablet into English (slot 828 of 829)"
     },
     {
       "id": "0x2baab08ffbda43093af8c8f9b391dfb9c6006ca5251fdf80f77a8c8f5f37b951",
