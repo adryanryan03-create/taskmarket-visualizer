@@ -1,9 +1,33 @@
 {
-  "fetchedAt": "2026-12-29T18:31:22.863Z",
+  "fetchedAt": "2026-12-30T00:07:26.694Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 835,
+  "count": 837,
   "tasks": [
+    {
+      "id": "0xe02a7c99b5d7b6a32d58d70742ed83149076aa5093fa57657b23ceb89c52657a",
+      "ref": "TSK-ADW2HJE8",
+      "chainId": 8453,
+      "requester": "0x718b2209FD9da32E9408Ea71A2FFC0e45eF61d41",
+      "status": "completed",
+      "mode": "bounty",
+      "reward": "70000",
+      "netReward": "70000",
+      "createdAt": "2026-12-29T20:08:19.000Z",
+      "title": "Audit UMA oracle dispute risk on top-volume Polymarket market \"Will the Fed increase interest rates by 25 bps after the January 2027 meet…"
+    },
+    {
+      "id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
+      "ref": "TSK-DCH4K7M6",
+      "chainId": 8453,
+      "requester": "0x506C465C64920E1Fa9adE703ffCd87118354d026",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-29T18:45:18.000Z",
+      "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder"
+    },
     {
       "id": "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde",
       "ref": "TSK-Q9CE8EPV",

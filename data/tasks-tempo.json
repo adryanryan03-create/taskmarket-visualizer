@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-29T18:31:22.863Z",
+  "fetchedAt": "2026-12-30T00:07:26.694Z",
   "chain": "tempo",
   "chainId": 4217,
-  "count": 6060,
+  "count": 6061,
   "tasks": [
+    {
+      "id": "0x5e8c02b7cebe92c0519fba26c2c6e68e17ad20e82708af5bfe53b99c4c53177d",
+      "ref": "TSK-6PMJ4ES6",
+      "chainId": 4217,
+      "requester": "0x34C6DdDC374d4E40275b07c8285ed4C02b6D45b0",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-29T22:49:46.000Z",
+      "title": "Write a short, original explainer (150-250 words) of how GenLayer validators reach consensus on subjective questions, for a general crypt…"
+    },
     {
       "id": "0x4171e673ed0293c1c740f47bf8b2f06e0be2f39549482acc3d8283b169406d64",
       "ref": "TSK-AF3S74AQ",
@@ -33,7 +45,7 @@
       "ref": "TSK-S7BDC9RE",
       "chainId": 4217,
       "requester": "0x5c8ad2C56F1e128A980BEebf335F0A291bA2a3D4",
-      "status": "claimed",
+      "status": "appealing",
       "mode": "claim",
       "reward": "1000000",
       "netReward": "1000000",
@@ -177,7 +189,7 @@
       "ref": "TSK-790MESBZ",
       "chainId": 4217,
       "requester": "0xB4E529bd8EB2f378c860E4B7a09f2d19bdCDC482",
-      "status": "pending_approval",
+      "status": "open",
       "mode": "claim",
       "reward": "1000000",
       "netReward": "1000000",
