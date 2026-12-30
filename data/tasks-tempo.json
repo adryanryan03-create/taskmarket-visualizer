@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T07:38:43.945Z",
+  "fetchedAt": "2026-12-30T15:55:28.978Z",
   "chain": "tempo",
   "chainId": 4217,
-  "count": 6070,
+  "count": 6072,
   "tasks": [
+    {
+      "id": "0xce3f84831e20286fecf1032c79ef35fe1cde11da78ce899c30a9c75a871f0e97",
+      "ref": "TSK-M5EHC1D8",
+      "chainId": 4217,
+      "requester": "0xe5C9aAf58Ac935DE964987c946171498F9022550",
+      "status": "appealing",
+      "mode": "claim",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-30T12:50:51.000Z",
+      "title": "Write a short, original explainer (150-250 words) of how GenLayer validators reach consensus on subjective questions, for a general crypt…"
+    },
     {
       "id": "0x0a27a050a76b03178207f554318575812f80d2600c92c3f8edfc6ad6cf2dbf46",
       "ref": "TSK-EC9XMPKF",
@@ -7203,6 +7215,18 @@
       "netReward": "20000",
       "createdAt": "2026-12-22T22:42:02.000Z",
       "title": "Read one 4,000-year-old tablet into English (slot 1016 of 1037)"
+    },
+    {
+      "id": "0x142f829e7bbd10357df974afd1a798c71ab9fe8bba7cd9945adf47f9818fd7ef",
+      "ref": "TSK-1J96YHTQ",
+      "chainId": 4217,
+      "requester": "0x7Bb44188d19a2b06b6c01f3a8Be4f9Ad40e26afC",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "20000",
+      "netReward": "20000",
+      "createdAt": "2026-12-22T22:42:02.000Z",
+      "title": "Label one new organization address with public proof"
     },
     {
       "id": "0xa1273f39ca72af2e93cf47b251f7fd619465f98f7ad9d115e697f2a9ad2e99b0",

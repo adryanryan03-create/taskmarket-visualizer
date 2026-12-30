@@ -1,9 +1,45 @@
 {
-  "fetchedAt": "2026-12-30T07:38:43.945Z",
+  "fetchedAt": "2026-12-30T15:55:28.978Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 837,
+  "count": 840,
   "tasks": [
+    {
+      "id": "0x72cbc05985e41b89dacab8e95f87cb8b366ea3ac0fe568b23f782ccd2ac535ca",
+      "ref": "TSK-SW82B567",
+      "chainId": 8453,
+      "requester": "0x718b2209FD9da32E9408Ea71A2FFC0e45eF61d41",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "70000",
+      "netReward": "70000",
+      "createdAt": "2026-12-30T11:14:38.000Z",
+      "title": "PredictAsiaX Market & Oracle Audit: \"Will Dogecoin (DOGE) be above $0.0457 on CoinGecko at 11:00 UTC on Dec 31, 2026?\" (marketId: creator…"
+    },
+    {
+      "id": "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
+      "ref": "TSK-8CMRXQHA",
+      "chainId": 8453,
+      "requester": "0xf84b310c4227D8a76df050F2Bd8AFE40cb5212A0",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "250000",
+      "netReward": "250000",
+      "createdAt": "2026-12-30T11:08:35.000Z",
+      "title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact …"
+    },
+    {
+      "id": "0xe123fe900710091181567b740071b19778a8e52a13ac39a41b424a8a42f60d4e",
+      "ref": "TSK-GSHWE2A4",
+      "chainId": 8453,
+      "requester": "0x718b2209FD9da32E9408Ea71A2FFC0e45eF61d41",
+      "status": "completed",
+      "mode": "bounty",
+      "reward": "70000",
+      "netReward": "70000",
+      "createdAt": "2026-12-30T09:19:35.000Z",
+      "title": "Polymarket Oracle & Primary Source Evidence Audit: \"Emergency Fed Rate Cut in 2027?\" — Deliver a concise, machine-verifiable JSON or mark…"
+    },
     {
       "id": "0xe02a7c99b5d7b6a32d58d70742ed83149076aa5093fa57657b23ceb89c52657a",
       "ref": "TSK-ADW2HJE8",
