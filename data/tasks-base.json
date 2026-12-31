@@ -1,9 +1,45 @@
 {
-  "fetchedAt": "2026-12-31T02:11:31.609Z",
+  "fetchedAt": "2026-12-31T10:14:47.746Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 852,
+  "count": 855,
   "tasks": [
+    {
+      "id": "0xb2017843834dfb820df6d51569965ad5e837f4b7acfb578634e9fd6ceff55e3c",
+      "ref": "TSK-88E4RDVX",
+      "chainId": 8453,
+      "requester": "0xa95C9252edaB242D75bCA82125cb823835DdC85d",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "100000",
+      "netReward": "100000",
+      "createdAt": "2026-12-31T07:32:16.000Z",
+      "title": "# Pearlhash GPU contest 07 · r07eb4f95 · MAIN · one $0.10 prize"
+    },
+    {
+      "id": "0x2ee1f23bd6bd087489fdf5864f4b0a8144bba0bfe67169108cf8c00765205c0d",
+      "ref": "TSK-3K3BJ91N",
+      "chainId": 8453,
+      "requester": "0xa95C9252edaB242D75bCA82125cb823835DdC85d",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "10000",
+      "netReward": "10000",
+      "createdAt": "2026-12-31T07:12:10.000Z",
+      "title": "# Pearlhash GPU contest 07 · r07eb4f95 · PRE twice before MAIN · one conditional $0.01 bonus"
+    },
+    {
+      "id": "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
+      "ref": "TSK-TCV26S4Q",
+      "chainId": 8453,
+      "requester": "0xBE089F59E489B3C3965E2c9aA2B9e585de313282",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "30000000",
+      "netReward": "30000000",
+      "createdAt": "2026-12-31T05:39:47.000Z",
+      "title": "# Look after one street for three days | Starzip"
+    },
     {
       "id": "0x5f969cf908b183175019a735e41584d7f79a296708aa0c2b261234b0279702f1",
       "ref": "TSK-F9W6CKYD",
@@ -129,7 +165,7 @@
       "ref": "TSK-S2XH5BD5",
       "chainId": 8453,
       "requester": "0xe8508527979AfB31c8D40a6A2C5DC3E387063Ad6",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "15000000",
       "netReward": "15000000",
