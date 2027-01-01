@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2027-01-01T15:37:12.998Z",
+  "fetchedAt": "2027-01-01T21:58:07.018Z",
   "chain": "base",
   "chainId": 8453,
-  "count": 875,
+  "count": 876,
   "tasks": [
+    {
+      "id": "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
+      "ref": "TSK-0KEFH0ED",
+      "chainId": 8453,
+      "requester": "0x718b2209FD9da32E9408Ea71A2FFC0e45eF61d41",
+      "status": "open",
+      "mode": "bounty",
+      "reward": "100000",
+      "netReward": "100000",
+      "createdAt": "2027-01-01T15:52:18.000Z",
+      "title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1/capabilities/swa…"
+    },
     {
       "id": "0x27b4adb280f9a4d6621d9a51d4eb4a2f98563dc429c67a56e616b08f3300dd78",
       "ref": "TSK-VHXP5JDW",
@@ -33,7 +45,7 @@
       "ref": "TSK-J084GTA1",
       "chainId": 8453,
       "requester": "0x9250b7E03017467B0Aca061Eec33Db8D002ff689",
-      "status": "open",
+      "status": "completed",
       "mode": "bounty",
       "reward": "50000",
       "netReward": "50000",
