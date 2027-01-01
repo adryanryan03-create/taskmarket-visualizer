@@ -1,9 +1,21 @@
 {
-  "fetchedAt": "2026-12-31T18:25:43.793Z",
+  "fetchedAt": "2027-01-01T00:00:04.660Z",
   "chain": "tempo",
   "chainId": 4217,
-  "count": 6073,
+  "count": 6074,
   "tasks": [
+    {
+      "id": "0x5eb6d324ed5eecced36af1d7e6ccf55273e4477f5f22274c161bcf6723ae6366",
+      "ref": "TSK-VVVYD8FN",
+      "chainId": 4217,
+      "requester": "0x2E91D81D8CAAc7D854cC2370956C4D24C68b1f88",
+      "status": "appealing",
+      "mode": "claim",
+      "reward": "1000000",
+      "netReward": "1000000",
+      "createdAt": "2026-12-31T23:16:19.000Z",
+      "title": "Independently fact-check this beginner’s guide to GenLayer pre-mainnet staking: https://medium.com/@ayazunal450/before-mainnet-where-your…"
+    },
     {
       "id": "0xaa8d3115e17f965bdde24d29384200925a224b65dc9e3e54cf55a7b80957759c",
       "ref": "TSK-Q0KV6CZG",
